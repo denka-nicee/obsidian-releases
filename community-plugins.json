@@ -78748,5 +78748,13 @@
     "author": "Peiheng Lu",
     "description": "Renders Google Calendar in periodic notes and syncs Tasks-plugin lines with Google Tasks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "peihenglu/obsidian-google-sync"
+  },
+  {
+    "id": "task-matrix-eisenhower",
+    "name": "Task Matrix",
+    "author": "denka-nicee",
+    "description": "Eisenhower matrix and auto-sorted task lists from your Markdown notes.",
+    "repo": "denka-nicee/tasks-matrix"
   }
 ]
+
